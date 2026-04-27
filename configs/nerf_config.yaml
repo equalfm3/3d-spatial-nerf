@@ -1,0 +1,24 @@
+# NeRF Training Configuration
+# Adjust these parameters based on scene complexity and available compute.
+
+# Training parameters
+num_iterations: 5000
+batch_size: 1024
+learning_rate: 5.0e-4
+lr_decay_steps: 2500
+lr_decay_factor: 0.1
+
+# Sampling
+num_coarse_samples: 64
+num_fine_samples: 64
+near: 2.0
+far: 6.0
+
+# Image dimensions
+image_height: 100
+image_width: 100
+focal_length: 138.0
+
+# Logging
+log_interval: 100
+save_interval: 1000
